@@ -1,0 +1,27 @@
+[
+  {
+    "topic": "KRS",
+    "question": "Apa itu KRS?",
+    "answer": "KRS adalah Kartu Rencana Studi yang berisi mata kuliah yang direncanakan mahasiswa pada semester berjalan. Perubahan KRS harus mengikuti kalender akademik dan diperiksa staf akademik."
+  },
+  {
+    "topic": "UTS",
+    "question": "Bagaimana informasi jadwal UTS?",
+    "answer": "Jadwal UTS mengikuti kalender akademik dan jadwal mata kuliah masing-masing. Mahasiswa dapat meminta AI memeriksa jadwal pada data akademik demo."
+  },
+  {
+    "topic": "Pembayaran",
+    "question": "Bagaimana cara membayar kuliah?",
+    "answer": "Informasi metode dan tenggat pembayaran mengikuti ketentuan bagian keuangan kampus. Untuk status pembayaran pribadi, mahasiswa harus menggunakan fitur pemeriksaan pembayaran."
+  },
+  {
+    "topic": "Helpdesk",
+    "question": "Bagaimana melaporkan kendala portal?",
+    "answer": "Mahasiswa dapat menjelaskan kendala portal. CampusCare dapat membuat tiket bantuan untuk diteruskan kepada staf IT."
+  },
+  {
+    "topic": "Privasi",
+    "question": "Apakah data mahasiswa lain dapat dilihat?",
+    "answer": "Tidak. Layanan hanya boleh menampilkan data milik mahasiswa yang sedang teridentifikasi pada sesi."
+  }
+]

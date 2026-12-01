@@ -1,0 +1,16 @@
+[
+  {
+    "student_id": "20260001",
+    "period": "Ganjil 2026/2027",
+    "amount": 5000000,
+    "status": "PAID",
+    "paid_at": "2026-11-25"
+  },
+  {
+    "student_id": "20260002",
+    "period": "Ganjil 2026/2027",
+    "amount": 5000000,
+    "status": "PENDING",
+    "paid_at": null
+  }
+]

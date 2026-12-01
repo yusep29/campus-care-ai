@@ -1,0 +1,50 @@
+[
+  {
+    "ticket_id": "CC-261201-001",
+    "student_id": "20260001",
+    "category": "Helpdesk",
+    "description": "Siswa mengalami masalah login ke portal akademik",
+    "status": "OPEN",
+    "created_at": "2026-12-01T16:04:22"
+  },
+  {
+    "ticket_id": "CC-261201-002",
+    "student_id": "20260001",
+    "category": "PORTAL_LOGIN",
+    "description": "Saya mengalami masalah login ke portal akademik. Saya telah mencoba beberapa kali tetapi tidak berhasil. Saya telah memeriksa koneksi internet dan pengaturan akun, tetapi masalahnya masih berlanjut.",
+    "status": "OPEN",
+    "created_at": "2026-12-01T16:56:35"
+  },
+  {
+    "ticket_id": "CC-261201-003",
+    "student_id": "20260002",
+    "category": "PORTAL_LOGIN",
+    "description": "Siswa mengalami masalah login ke portal akademik",
+    "status": "OPEN",
+    "created_at": "2026-12-01T16:59:12"
+  },
+  {
+    "ticket_id": "CC-261201-004",
+    "student_id": "20260002",
+    "category": "PORTAL_LOGIN",
+    "description": "Butuh bantuan dengan masalah login ke portal akademik",
+    "status": "OPEN",
+    "created_at": "2026-12-01T17:08:42"
+  },
+  {
+    "ticket_id": "CC-261201-005",
+    "student_id": "20260001",
+    "category": "PORTAL_LOGIN",
+    "description": "Tidak bisa membuka mobile apps kampus",
+    "status": "OPEN",
+    "created_at": "2026-12-01T17:26:28"
+  },
+  {
+    "ticket_id": "CC-261201-006",
+    "student_id": "20260001",
+    "category": "ACADEMIC_SYSTEM",
+    "description": "Kapan UTS? Mahasiswa meminta informasi tentang jadwal UTS.",
+    "status": "OPEN",
+    "created_at": "2026-12-01T21:47:34"
+  }
+]

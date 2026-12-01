@@ -1,0 +1,16 @@
+[
+  {
+    "student_id": "20260001",
+    "name": "Andi Pratama",
+    "major": "Teknik Informatika",
+    "semester": 3,
+    "active": true
+  },
+  {
+    "student_id": "20260002",
+    "name": "Budi Santoso",
+    "major": "Sistem Informasi",
+    "semester": 5,
+    "active": true
+  }
+]

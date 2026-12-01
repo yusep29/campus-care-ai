@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CampusCare AI</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">C</div><div><b>CampusCare</b><small>AI Student Services</small></div></div>
+      <div class="side-label">LAYANAN</div>
+      <button class="quick" data-prompt="Tolong cek jadwal UTS Data Mining saya">▦ <span>Jadwal Akademik</span></button>
+      <button class="quick" data-prompt="Tolong cek status pembayaran semester saya">▤ <span>Pembayaran</span></button>
+      <button class="quick" data-prompt="Saya mengalami masalah login ke portal akademik">◉ <span>IT Helpdesk</span></button>
+      <div class="side-note"><b>Prototype perkuliahan</b><p>Gunakan data mahasiswa simulasi. Tidak terhubung ke sistem kampus sungguhan.</p></div>
+    </aside>
+    <section class="main-panel">
+      <header class="topbar"><div><span class="eyebrow">STUDENT SUPPORT</span><h1>CampusCare AI</h1></div><span class="online"><i></i> Assistant online</span></header>
+      <section class="identity">
+        <label for="studentId">ID Mahasiswa Demo</label>
+        <select id="studentId">
+          <option value="20260001">20260001 — Andi Pratama</option>
+          <option value="20260002">20260002 — Budi Santoso</option>
+        </select>
+        <span>Identitas simulasi untuk demonstrasi kelas.</span>
+      </section>
+      <section id="chat" class="chat">
+        <div class="welcome">
+          <div class="bot-avatar">✦</div>
+          <h2>Halo! Ada yang bisa saya bantu?</h2>
+          <p>Saya CampusCare AI. Saya bisa mencari informasi akademik, memeriksa pembayaran, dan membuat tiket bantuan.</p>
+          <div class="suggestions">
+            <button data-prompt="Kapan jadwal UTS Data Mining saya?">Cek jadwal UTS</button>
+            <button data-prompt="Apakah pembayaran semester saya sudah diterima?">Cek pembayaran</button>
+            <button data-prompt="Saya tidak bisa login ke portal akademik">Buat tiket IT</button>
+          </div>
+        </div>
+      </section>
+      <form id="chatForm" class="composer">
+        <input id="message" autocomplete="off" placeholder="Tulis pertanyaan atau kebutuhanmu..." required>
+        <button id="sendBtn" type="submit">Kirim ↑</button>
+      </form>
+      <footer>CampusCare AI • Prototype akademik • Data simulasi</footer>
+    </section>
+  </main>
+  <script src="/static/js/chat.js"></script>
+</body>
+</html>
